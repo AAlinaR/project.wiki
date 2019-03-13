@@ -9,6 +9,5 @@ Welcome to the project wiki!
 
 
 # Изображения
-
+![Зена!](https://pp.userapi.com/c850336/v850336578/102ca9/9qFWzkOQlX8.jpg)
 # Ссылки
-[Habr](https://vk.com/away.php?utf=1&to=https%3A%2F%2Fhabr.com%2Fru%2Fpost%2F125999%2F)
