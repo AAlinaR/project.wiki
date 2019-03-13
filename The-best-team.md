@@ -9,5 +9,5 @@ Welcome to the project wiki!
 
 
 # Изображения
-![Зена!](https://pp.userapi.com/c850336/v850336578/102ca9/9qFWzkOQlX8.jpg)
+![Зена!](https://pp.userapi.com/c849320/v849320503/154459/C54S8x5eAIk.jpg)
 # Ссылки
