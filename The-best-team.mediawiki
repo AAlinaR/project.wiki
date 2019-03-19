@@ -3,15 +3,14 @@ Welcome to the project wiki!
 
 Основой нашего проекта является простой код, выводящий список нашей команды. Данный код был написан на языке java в среде разработки Eclipse, и связанный с  GitHub. 
 ===Реализация проекта===
-
 Участники:
-# Акмалиева Алия Алмазовна
-# Ахатова Алина Рашидовна
-# Мугафарова Зенфира Ниязовна
-# Сиротина Алена Алексеевна
-# Султанов Азамат 
-# Яфаева Лилия
-[[https://user-images.githubusercontent.com/47585443/54604231-4e6eb880-4a57-11e9-8901-af038426c062.png]]
+# Акмалиева Алия Алмазовна [mailto:aliusha.akmalieva@mail.ru]
+# Ахатова Алина Рашидовна [mailto:alinka.akhatova@mail.ru]
+# Мугафарова Зенфира Ниязовна [mailto:nafisa.mugafarova@mail.ru]
+# Сиротина Алена Алексеевна [mailto:sirotinaalenushk@mail.ru]
+# Султанов Азамат [mailto:sultanov-azamat1997@mail.ru]
+# Яфаева Лилия [mailto:yafaeva2015@mail.ru]
+[[https://user-images.githubusercontent.com/47585443/54604330-8ece3680-4a57-11e9-9cf6-66f9b079ed83.png]]
 =Код программы=
 <source lang=java>
 public class Group {
