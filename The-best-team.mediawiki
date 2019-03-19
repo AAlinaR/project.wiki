@@ -42,8 +42,7 @@ public class Group {
 ::-''Удобство платформы
 =Концепции GitHab=
 [[https://user-images.githubusercontent.com/47585443/54605158-ac040480-4a59-11e9-9e74-09c3e2ff1a84.png]]
-
-{|  !style="text-align:center;color:red"; 
+{|!style="text-align:center;color:red"; 
 !'''№''' 
 !'''Название'''  
 !'''Описание'''
