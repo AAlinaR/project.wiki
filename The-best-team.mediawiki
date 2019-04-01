@@ -9,7 +9,7 @@ Welcome to the project wiki!
 # Мугафарова Зенфира Ниязовна 
 # Сиротина Алена Алексеевна 
 # Султанов Азамат 
-# Яфаева Лилия 
+# Яфаева Лилия Закировна [yafaeva2015@mail.ru]
 [[https://user-images.githubusercontent.com/47585443/54605091-7b23cf80-4a59-11e9-8390-c02f63d2e1b0.png]]
 =Код программы=
 <source lang=java>
